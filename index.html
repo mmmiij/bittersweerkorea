@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BitterSweet Korea Group</title>
+    <link rel="stylesheet" href="/민주/web/style.css" />
+  </head>
+  <body>
+    <section class="splash" id="splash">
+      <div class="splash-inner">
+        <h1 class="brand-title">
+          <span class="word">BitterSweet</span>
+          <span class="word">Korea</span>
+          <span class="word">Group</span>
+        </h1>
+        <!-- <div class="brand-line"></div> -->
+        <p class="brand-subtitle">
+          아이의 성장부터 당신의 활력까지, 삶의 모든 순간을 짓고 연구하는 웰빙 파트너
+        </p>
+      </div>
+    </section>
+    <main class="main-content">
+      <div class="brand-gallery">
+        <div class="gallery-item bisko">
+          <img src="/민주/web/img/bisko.jpg" alt="헬스케어사업">
+          <div class="gallery-overlay">
+            <img src="/민주/web/img/bisko_logo.png" alt="비스코로고" class="overlay-logo">
+            <a href="http://bisko.co.kr/" class="overlay-link" target="_blank">바로가기
+              <span class="overlay-arrow"></span>
+            </a>
+          </div>
+        </div>
+        <div class="gallery-item pongpong">
+          <img src="/민주/web/img/pongpngflower.jpg" alt="키즈사업">
+          <div class="gallery-overlay">
+            <img src="/민주/web/img/pongpong_logo.png" alt="퐁퐁로고" class="overlay-logo">
+            <a href="https://pongpong.kr/" class="overlay-link" target="_blank">바로가기
+              <span class="overlay-arrow"></span>
+            </a>
+          </div>
+        </div>
+        <div class="gallery-item soban">
+          <img src="/민주/web/img/soban.jpg" alt="외식사업">
+          <div class="gallery-overlay">
+            <img src="/민주/web/img/soban_logo.png" alt="소반로고" class="overlay-logo">
+            <a href="http://www.soban.asia/" class="overlay-link" target="_blank">바로가기
+              <span class="overlay-arrow"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        const splash = document.getElementById('splash');
+        const main = document.querySelector('.main-content');
+
+        setTimeout(() => {
+          splash.classList.add('shrink'); // 스플래시 올라감
+        }, 2600);
+
+        setTimeout(() => {
+          main.classList.add('visible'); // 잠시 후 main-content 올라옴
+        }, 3500); // 2800 + 800ms 딜레이
+      });
+    </script>
+  </body>
+</html>
